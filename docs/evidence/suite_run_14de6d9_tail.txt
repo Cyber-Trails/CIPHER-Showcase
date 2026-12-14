@@ -1,0 +1,41 @@
+# Excerpt (last 40 lines) of the full-suite run on commit 14de6d9 (rebirth production), run in the real tree, 2026-11-29. Paths shortened.
+<frozen abc>:106
+  <frozen abc>:106: DeprecationWarning: `AudioContextTTSService` is deprecated since 0.0.105 and will be removed in 2.0.0. Use `WebsocketTTSService` instead.
+
+cipher/tests/test_audio_underrun_2026_10_27.py::test_after_an_interruption_the_next_reply_is_not_an_underrun
+  ~/Developer/CIPHER_P1/.venv/lib/python3.13/site-packages/pipecat/processors/frame_processor.py:1150: RuntimeWarning: coroutine 'FrameProcessor.__process_frame_task_handler' was never awaited
+    [one line of program code removed]
+  Enable tracemalloc to get traceback where the object was allocated.
+  See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+
+cipher/tests/test_vs1_voice_output_stall_2026_11_16.py::test_unusable_output_is_rebuilt_once_then_left_alone
+cipher/tests/test_vs1_voice_output_stall_2026_11_16.py::test_review1_restart_after_a_write_off_makes_the_output_usable_and_audible_again
+cipher/tests/test_vs1_voice_output_stall_2026_11_16.py::test_review1_a_dead_output_stays_usable_so_a_new_macos_output_can_bring_it_back
+  ~/Developer/CIPHER_P1/cipher/agent/transport.py:146: RuntimeWarning: coroutine 'CipherOutput._rebuild' was never awaited
+    [one line of program code removed]
+  Enable tracemalloc to get traceback where the object was allocated.
+  See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+keychain guard: real security calls under a fake HOME = 0; refused = 1; tripwire passes (her HOME) = 0; log ~/Developer/CIPHER_P1/test_tmp/run-6wkw73so/keychain_guard.log
+4000 passed, 135 skipped, 12 xfailed, 5 warnings in 770.28s (0:12:50)
+nanobind: leaked 1 instances!
+nanobind: leaked 1 types!
+ - leaked type "soxr.soxr_ext.CSoxr"
+nanobind: leaked 14 functions!
+ - leaked function "engine"
+ - leaked function ""
+ - leaked function "clear"
+ - leaked function "process_float64"
+ - leaked function "num_clips"
+ - leaked function ""
+ - leaked function ""
+ - leaked function "process_float32"
+ - leaked function "process_int16"
+ - leaked function "__init__"
+ - leaked function "process_int32"
+ - leaked function ""
+ - leaked function ""
+ - leaked function "delay"
+nanobind: this is likely caused by a reference counting issue in the binding code.
+See https://nanobind.readthedocs.io/en/latest/refleaks.html

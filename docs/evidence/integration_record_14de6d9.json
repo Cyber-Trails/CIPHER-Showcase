@@ -1,0 +1,31 @@
+{
+ "commit": "14de6d9be0c926c01303ce5e6c64faeef00903f7",
+ "live_at_check": "6314e93ab7a7c58d96bac9e5852b56a334f749e2",
+ "at": "2026-11-29 12:05:40",
+ "sensitive_files": [
+  "config/deploy_risk_map.json",
+  "config/rebirth_kit.json",
+  "scripts/rebirth_archive.py",
+  "scripts/rebirth_backup.py",
+  "scripts/rebirth_cold.py",
+  "scripts/rebirth_places.py"
+ ],
+ "checks": [
+  {
+   "name": "live_tests",
+   "ok": true,
+   "detail": "3 file(s): 99 passed in 15.84s"
+  },
+  {
+   "name": "brains_egress",
+   "ok": true,
+   "detail": "claude claude-opus-5-5 'ok' 0.80s; groq openai/gpt-oss-20b 'ok' 0.44s; nothing denied"
+  },
+  {
+   "name": "speech",
+   "ok": true,
+   "detail": "KokoroTTS rendered 3.1s of audio in 1.7s (not played)"
+  }
+ ],
+ "passed": true
+}

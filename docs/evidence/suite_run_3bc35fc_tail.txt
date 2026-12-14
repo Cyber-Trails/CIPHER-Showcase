@@ -1,0 +1,41 @@
+# Excerpt (last 40 lines) of the full-suite run on commit 3bc35fc (approval clock), 2026-11-30. Paths shortened.
+SKIPPED [3] cipher/tests/test_p1_07_partcd.py: OM1 superseded: speak-it / follow-mode singing / unaddressed fragments by keyword (replay: no_singing_in_song, for_sure_singalong, bare_say)
+SKIPPED [1] cipher/tests/test_p1_07_speech_repair.py:141: no Owner recordings
+SKIPPED [3] cipher/tests/test_p1_competence.py: OM1 superseded: tools offered by keyword routing (replay: teach_osi, open_hcc_by_name)
+SKIPPED [1] cipher/tests/test_p1_competence.py: retired by design: Core v2 Stage 2 offers tools by registry context (§2.4)
+SKIPPED [1] cipher/tests/test_p1_embodiment_assets.py:57: archive/prototype_i blend files removed from the repo (on disk + T7 only)
+SKIPPED [1] cipher/tests/test_provider_usage_2026_10_23.py: retired by design: Core v2 Stage 2 offers tools by registry context (§2.4)
+SKIPPED [1] cipher/tests/test_ql1_quiet_listening_2026_11_09.py:345: real Mac audio check: CIPHER_REAL_AUDIO=1
+SKIPPED [8] cipher/tests/test_routing_first_2026_10_12.py: OM1 superseded: routes / GCA commands / multi-step plans decided by keyword grammar (replay: teach_osi, lower_screen, go_to_bed)
+SKIPPED [1] cipher/tests/test_security_leftovers_2026_10_30.py:599: real DNS: set CIPHER_LIVE_TESTS=1
+SKIPPED [1] cipher/tests/test_teach_not_quiz_2026_10_25.py: OM1 superseded: generate_image offered by keyword routing (replay: teach_osi)
+SKIPPED [2] cipher/tests/test_teaching_conversational_2026_10_21.py: OM1 superseded: lesson / quiz words decided by keyword in the fast-path replay (replay: after_a_while_quiz, teach_osi)
+SKIPPED [6] cipher/tests/test_tool_use_unification_2026_10_27.py: OM1 superseded: tools offered by understanding contexts (<= 6) instead of one static set (replay: (test_debloat::test_one_static_tool_set_on_every_turn_whatever_she_says))
+SKIPPED [1] cipher/tests/test_u1_2026_10_29.py: OM1 superseded: 'go to bed' = standby by keyword (replay: go_to_bed)
+SKIPPED [7] cipher/tests/test_u1b_2026_10_29.py: OM1 superseded: placement phrasings / scooch / glass request / complaint form decided by keyword (replay: lower_screen, scoot_window, scoot_repeat)
+SKIPPED [10] cipher/tests/test_u1b_2026_10_29.py:196: OM1 superseded: placement phrasings / scooch / glass request / complaint form decided by keyword (replay: lower_screen, scoot_window, scoot_repeat)
+SKIPPED [8] cipher/tests/test_u2_perspective_research_2026_10_30.py: OM1 superseded: self-comparison research + check-in timer started by keyword in the controller (replay: say_inside_sentence, follow_me_story)
+SKIPPED [1] cipher/tests/test_understand_first_controls_2026_10_22.py: retired by design: Core v2 Stage 2 offers tools by registry context (§2.4)
+SKIPPED [3] cipher/tests/test_understand_first_controls_2026_10_22.py: OM1 superseded: visual meaning routing (draw / generate / HUD) by keyword (replay: teach_osi)
+4022 passed, 143 skipped, 12 xfailed, 66 warnings in 749.19s (0:12:29)
+nanobind: leaked 1 instances!
+nanobind: leaked 1 types!
+ - leaked type "soxr.soxr_ext.CSoxr"
+nanobind: leaked 14 functions!
+ - leaked function "process_float64"
+ - leaked function ""
+ - leaked function ""
+ - leaked function "__init__"
+ - leaked function "clear"
+ - leaked function "process_float32"
+ - leaked function "delay"
+ - leaked function ""
+ - leaked function "process_int16"
+ - leaked function "num_clips"
+ - leaked function "process_int32"
+ - leaked function "engine"
+ - leaked function ""
+ - leaked function ""
+nanobind: this is likely caused by a reference counting issue in the binding code.
+See https://nanobind.readthedocs.io/en/latest/refleaks.htmlMon Nov 30 19:22:58 PST 2026
+3bc35fc4267c0bd54f55e13a3e08ac08c1248a4c

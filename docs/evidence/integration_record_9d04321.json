@@ -1,0 +1,43 @@
+{
+ "commit": "9d04321b883f868d23aa9a9fe5d4bcb514fc896f",
+ "live_at_check": "8c2d0af52387dd8afccfb9166ae07dee07c2c0d2",
+ "at": "2026-11-04 04:44:20",
+ "sensitive_files": [
+  "cipher/agent/llm.py",
+  "cipher/agent/pipeline.py",
+  "cipher/agent/restored.py",
+  "cipher/agent/tools.py",
+  "cipher/brains.py",
+  "cipher/config.py",
+  "cipher/core/capabilities.py",
+  "cipher/core/controller.py",
+  "cipher/core/endturn.py",
+  "cipher/core/one_mind.py",
+  "cipher/core/repeat_mode.py",
+  "cipher/core/skills.py",
+  "cipher/main.py",
+  "cipher/tests/conftest.py",
+  "config/context_budget.json",
+  "config/feature_registry.json",
+  "presence/macos/FaceEngineA.swift",
+  "scripts/deploy_runtime.py"
+ ],
+ "checks": [
+  {
+   "name": "live_tests",
+   "ok": true,
+   "detail": "3 file(s): 99 passed in 13.94s"
+  },
+  {
+   "name": "brains_egress",
+   "ok": true,
+   "detail": "claude claude-opus-5-5 'ok' 0.99s; groq openai/gpt-oss-20b 'ok' 0.77s; nothing denied"
+  },
+  {
+   "name": "speech",
+   "ok": true,
+   "detail": "KokoroTTS rendered 3.1s of audio in 1.7s (not played)"
+  }
+ ],
+ "passed": true
+}

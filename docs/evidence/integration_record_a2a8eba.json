@@ -1,0 +1,41 @@
+{
+ "commit": "a2a8eba7379450655891aea64b8a35ddf0bb4790",
+ "live_at_check": "643b61a04dadefdc881c71f4cedca685b3734bdf",
+ "at": "2026-12-06 04:25:09",
+ "sensitive_files": [
+  "cipher/agent/tools.py",
+  "cipher/authority/gateway.py",
+  "cipher/core/capabilities.py",
+  "cipher/core/one_mind.py",
+  "cipher/guard.py",
+  "cipher/hands/drive.py",
+  "cipher/hands/screen.py",
+  "cipher/hands/tools.py",
+  "cipher/macctl.py",
+  "cipher/policy.py",
+  "config/context_budget.json"
+ ],
+ "checks": [
+  {
+   "name": "live_tests",
+   "ok": true,
+   "detail": "3 file(s): 99 passed in 13.93s"
+  },
+  {
+   "name": "brains_egress",
+   "ok": true,
+   "detail": "claude claude-opus-5-5 'ok' 0.81s; groq openai/gpt-oss-20b 'ok' 0.33s; nothing denied"
+  },
+  {
+   "name": "speech",
+   "ok": true,
+   "detail": "KokoroTTS rendered 3.1s of audio in 1.3s (not played)"
+  },
+  {
+   "name": "hands",
+   "ok": true,
+   "detail": "}"
+  }
+ ],
+ "passed": true
+}
