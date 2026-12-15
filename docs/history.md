@@ -16,7 +16,7 @@ CIPHER began as a hand drawing in June 2026: a glass figure with a light inside,
 | August 18 to 21 | The specification approved and frozen by Mildred in writing, step by step. Approving the plan and authorizing the build were kept separate. |
 | August 24 to September 5 | The first gate code written and tested: the Owner Gate, permission checks, her own identity step. |
 | September 9 to 11 | Five security bundles designed, approved, built one at a time, and tested. |
-| September 27 | CIPHER_P1: a new build. The security core was in place within the first hour, before he could take any action. |
+| September 27 | A new build. The security core was in place within the first hour, before he could take any action. |
 | October 5 | A living face. |
 | October to December | One checkpoint for every consequential action; her approval recorded before sensitive changes go live; backups and recovery work. |
 | December 8 | Decision 299: CIPHER does everything except the security-sensitive things agreed in advance: sell, buy, delete, looking at the screen, sensitive and restricted files. |
@@ -45,7 +45,7 @@ Mildred Owens decides. Nothing consequential happens without the Owner Gate, and
 | Fix built, not live yet | 4 of 14 |
 | Still open | 1 of 14 |
 
-Four of the five bundles passed. One bundle did not pass its test on the live system; the repair is built and waits for the Owner's approval.
+Four of the five bundles passed. One bundle did not pass its test on the live system: repairs for four of its gates are built and wait for the Owner's approval; one gate is still open.
 
 Other checks: of the ten well-known risks for AI applications (OWASP), four passed on 4 December and are due for a re-check, two were repaired and need a re-test, and four are still open. This is mapped to the list, not a compliance claim.
 

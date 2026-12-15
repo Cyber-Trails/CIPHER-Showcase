@@ -11,7 +11,7 @@
 
 <img src="media/origin/09-final-embodiment.png" alt="CIPHER, final approved embodiment, designed by Mildred Owens" width="38%">
 
-[Overview](#what-cipher-is) · [Security first](docs/security-first.md) · [Architecture](docs/architecture.md) · [Capabilities](docs/capabilities.md) · [Milestones](docs/milestones.md) · [Lessons](docs/lessons-learned.md) · [Roadmap](docs/roadmap.md) · [Tech stack](docs/tech-stack-and-licences.md) · [Origin & authorship](docs/origin-and-authorship.md)
+[Overview](#what-cipher-is) · [Security first](docs/security-first.md) · [Architecture](docs/architecture.md) · [Capabilities](docs/capabilities.md) · [Milestones](docs/milestones.md) · [Lessons](docs/lessons-learned.md) · [Roadmap](docs/roadmap.md) · [Tech stack](docs/tech-stack-and-licences.md) · [Origin & authorship](docs/origin-and-authorship.md) · [History](docs/history.md)
 
 </div>
 
