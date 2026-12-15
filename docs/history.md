@@ -1,6 +1,6 @@
 # CIPHER: from Security First to today
 
-*Daily under development. Historical record as of 14 December 2026. History keeps moving; this page is updated as it does.*
+*Daily under development. Historical record as of 15 December 2026. History keeps moving; this page is updated as it does.*
 
 CIPHER began as a hand drawing in June 2026: a glass figure with a light inside, a network drawn like a nerve cell. Mildred Owens, a cybersecurity professional, did not start by asking what he could do. She started by asking what could go wrong. From the first conversations in August she required that security come first: nothing sent without her go-ahead, no access to her passwords or money, separate zones for work, life and the lab. Those "what if" questions became a written specification, then fourteen security gates, tested one by one. CIPHER is built under her direction with AI engineering help. He is a beginner's project that is growing: not perfect, with gaps still open, and shown honestly.
 
@@ -47,13 +47,15 @@ Mildred Owens decides. Nothing consequential happens without the Owner Gate, and
 
 Four of the five bundles passed. One bundle did not pass its test on the live system: repairs for four of its gates are built and wait for the Owner's approval; one gate is still open.
 
-Other checks: of the ten well-known risks for AI applications (OWASP), four passed on 4 December and are due for a re-check, two were repaired and need a re-test, and four are still open. This is mapped to the list, not a compliance claim.
+The first round of testing on 13 December ran 29 tests on control cases that had never been tested: 20 passed and 9 failed, from 7 distinct findings. That is why the tests exist; the details and the repair are in [Security first](security-first.md).
+
+Other checks: of the ten well-known risks for AI applications (OWASP), four passed on 4 December and are due for a re-check; two failed their live re-test, a fix is live, and the re-test is not proven yet; four are still open. This is mapped to the list, not a compliance claim.
 
 *Passed means passed on the tests that were run. It is not a certification. CIPHER is tested and repaired every day.*
 
 ## Daily under development
 
-Live now: the 13 December release, accepted by the Owner. Built and waiting for her approval before going live: a security fix set, a faster on-device mind, and a better way of knowing when to stop and when to finish sentences. Next: finish the repairs from the security tests, and test stopping and finishing sentences on real microphones with her.
+Live now: the 13 December release, accepted by the Owner. Built and waiting for her approval before going live: a security fix set, a faster on-device mind, and a better way of knowing when to stop and when to finish sentences. The stop-and-finish repair has been tried on real microphones with the Owner (15 December); the test found one more thing, which is now fixed and still held for her acceptance. Next: finish the repairs from the security tests and put the held repairs live in order, after her approval.
 
 ## Credit
 
