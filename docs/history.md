@@ -11,7 +11,7 @@ CIPHER began as a hand drawing in June 2026: a glass figure with a light inside,
 | June 29 | The first drawing: a glass figure, a nerve-cell soma inside, light pulses for data. Her own dated sketches. |
 | June 30 to July 6 | A written plan for a 3D holographic CIPHER and a finished shaded drawing. |
 | Early August | Security before features: "I want mine to have security protocols and measures from the very beginning." (3 August) |
-| August 3 to 5 | The "what if" questions: what if someone else tries to use him, what if he is fooled by a page that contains instructions, what if he says it worked and it did not. Each became a requirement. |
+| August 3 to 5 | The "what if" questions: what if someone else tries to use him, what if he is fooled by a page that contains instructions, what if he says it worked and it did not. Each became a requirement. That evening ChatGPT also proposed separating abilities into controlled security zones behind an approval gateway; the Owner's own screenshots show this proposal. |
 | August 4 | The founding charter named the project: Cybersecurity Intelligence Platform for Human Empowerment and Resilience. |
 | August 18 to 21 | The specification approved and frozen by Mildred in writing, step by step. Approving the plan and authorizing the build were kept separate. |
 | August 24 to September 5 | The first gate code written and tested: the Owner Gate, permission checks, her own identity step. |
@@ -42,10 +42,10 @@ Mildred Owens decides. Nothing consequential happens without the Owner Gate, and
 | Result | Gates |
 |---|---|
 | Passed | 9 of 14 |
-| Fix built, not live yet | 4 of 14 |
+| Fix went live 15 December, re-test pending | 4 of 14 |
 | Still open | 1 of 14 |
 
-Four of the five bundles passed. One bundle did not pass its test on the live system: repairs for four of its gates are built and wait for the Owner's approval; one gate is still open.
+Four of the five bundles passed. One bundle did not pass its test on the live system: repairs for four of its gates went live on 15 December after her approval and must now be re-tested before they count as passed; one gate is still open.
 
 The first round of testing on 13 December ran 29 tests on control cases that had never been tested: 20 passed and 9 failed, from 7 distinct findings. That is why the tests exist; the details and the repair are in [Security first](security-first.md).
 
@@ -53,9 +53,13 @@ Other checks: of the ten well-known risks for AI applications (OWASP), four pass
 
 *Passed means passed on the tests that were run. It is not a certification. CIPHER is tested and repaired every day.*
 
+## Record closed
+
+The historical record up to 14 December 2026 was reviewed against the Owner's own screenshots and saved evidence, and the Owner closed it on 15 December 2026. What is still open stays open and is shown as open: the original full chat transcripts, the raw September test logs, and the exact moment bundle 1 was signed off. Anything found later is added as a separate chapter, not by rewriting this one.
+
 ## Daily under development
 
-Live now: the 13 December release, accepted by the Owner. Built and waiting for her approval before going live: a security fix set, a faster on-device mind, and a better way of knowing when to stop and when to finish sentences. The stop-and-finish repair has been tried on real microphones with the Owner (15 December); the test found one more thing, which is now fixed and still held for her acceptance. Next: finish the repairs from the security tests and put the held repairs live in order, after her approval.
+Live now: the security fix set and the on-device mind work, both put live on 15 December after the Owner's approval; they await her acceptance and re-testing. Built and waiting for her approval before going live: a better way of knowing when to stop and when to finish sentences. It has been tried on real microphones with the Owner (15 December); the test found one more thing, which is now fixed and still held for her acceptance. Next: re-test the repaired gates, finish the remaining repairs, and put the held repair live after her approval.
 
 ## Credit
 
