@@ -24,18 +24,18 @@ Status on **14 December 2026**, for the version that is live. "Tested" means tes
 | # | Control | Purpose | Status |
 |---|---|---|---|
 | C-01 | Identity | Only CIPHER's own identity acts | **Live.** One read-only policy check still to tighten; no live feature uses it |
-| C-02 | Authentication / Owner Gate | Owner authority is required and fails closed | **Live.** Sensitive releases need the owner's Touch ID or password. Clean refusal when the owner record is missing: repair ready |
+| C-02 | Authentication / Owner Gate | Owner authority is required and fails closed | **Live.** Sensitive releases need the owner's Touch ID or password. Clean refusal when the owner record is missing: repair live 15 December, re-test pending |
 | C-03 | Capability / authorization | Every action gets a policy and authorization decision | **Live.** 169 of 169 actions had a recorded decision in the October review |
 | C-04 | Operational scope | Every action carries a scope (read-only, local write, destructive, external network) | **Live.** Folder rules updated 8 December |
 | C-05 | Autonomy | Autonomous action needs explicit delegation | **Built.** Not used in live work yet |
 | C-06 | Policy / risk | Forbidden actions are blocked before anything else runs | **Live and tested.** 6 of 6 forbidden commands blocked before they started |
 | C-07 | Human authorization / safe preview | Consequential actions are read back and need live confirmation | **Live and tested.** A yes works once and expires, and changed details are refused. Next: signing the details into the approval record |
 | C-08 | Delegation | Delegated agents get read-only authority | **Built and tested as a policy.** No helper agent is live yet |
-| C-09 | Blast-radius control | Limits how much one request can do | **Live and tested.** The step limit held. Two gaps found; repair ready |
+| C-09 | Blast-radius control | Limits how much one request can do | **Live and tested.** The step limit held. Two gaps found; repair live 15 December, re-test pending |
 | C-10 | Secure execution | Actions run so they can be stopped | **Live and tested.** Emergency Stop ended a running command and everything it had started |
 | C-11 | Outcome verification | "Executed" is not "verified" | **Partial.** CIPHER checks several results on screen; an independent check for every action is being built |
 | C-12 | Audit / evidence | Hash-chained, redacted, verifiable evidence log | **Live and tested.** 150,527 records intact; edits, deletions and swaps detected |
-| C-13 | Containment / recovery | Emergency Stop, hard mute (microphone closed), standby | **Partial.** Stop works in short steps and for running commands. Two gaps in long jobs; repair ready |
+| C-13 | Containment / recovery | Emergency Stop, hard mute (microphone closed), standby | **Partial.** Stop works in short steps and for running commands. Two gaps in long jobs; repair live 15 December, re-test pending |
 | C-14 | Untrusted input / prompt injection | Web, email and screen content is treated as data, not instructions | **Live.** Hidden orders in a web page changed nothing in the December control test. The live re-test for prompt injection did not pass; the gap is open and a further re-test is needed |
 
 ## What testing found, and what happens next

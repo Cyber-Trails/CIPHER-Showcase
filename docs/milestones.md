@@ -62,7 +62,7 @@ Still being built and not yet live: a controlled rebuild of the remaining rule-b
 - **Privacy protection, live and accepted.** A gap in what could be sent to cloud models was found, treated as an incident and fixed. The fix covers text sent to cloud AI models. A web search in the browser or a weather lookup during a private conversation still goes out; the creator decided to leave that as it is. [Case study](https://github.com/Cyber-Trails/CIPHER-Engineering-Evidence/blob/main/case-studies/DE-02-privacy-incident.md).
 - **Rebirth test.** The creator reports that the restore test under a second user account on the same Mac passed: the face, hearing and speech worked. Memory after a restart and a separate Mac are still not verified.
 - **Rebuild halted and under repair.** A rebuild of the rule layer passed its tests, but its enforcement had become weaker and its tests asked for less. It was stopped before release and has never been live. [Case study](https://github.com/Cyber-Trails/CIPHER-Engineering-Evidence/blob/main/case-studies/DE-01-rebuild-kept-on-hold.md).
-- **Emergency stop and approval gaps, open.** Security tests found gaps in the live assistant. A repair is built and tested, and is not live yet. [Case study](https://github.com/Cyber-Trails/CIPHER-Engineering-Evidence/blob/main/case-studies/DE-04-control-tests-that-failed.md).
+- **Emergency stop and approval gaps, open.** Security tests found gaps in the live assistant. A repair went live on 15 December after the Owner's approval; it is not counted as passed until it is re-tested. [Case study](https://github.com/Cyber-Trails/CIPHER-Engineering-Evidence/blob/main/case-studies/DE-04-control-tests-that-failed.md).
 
 ## Before CIPHER P1
 
